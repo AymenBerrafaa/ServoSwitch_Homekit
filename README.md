@@ -29,7 +29,9 @@ The servo motion can be used to press a button, flip a mechanical switch, or mov
 
 📜 Firmware
 
-Code/firmware is provided in servo_homekit.ino
+Code/firmware is provided in switch_apple_homekit.ino
+my_accessory.c
+wifi_info.h
 
 🚀 Features
 
